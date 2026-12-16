@@ -35,4 +35,4 @@ Currently under development.
 Clone the repository:
 
 ```bash
-git clone http://localhost:3000
+git clone https://github.com/soilh91/adir
