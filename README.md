@@ -3,16 +3,36 @@
 A personal finance management platform
 designed for students and young adults.
 
-## Features
+## About The Project
 
-- Track income and expenses.
-- Manage personal budgets.
-- View financial reports.
+ADIR aims to help students and young adults
+manage their personal finances and understand
+their spending habits.
+
+## Planned Features
+
+- Income and expense tracking.
+- Personal budget management.
+- Expense categorization.
+- Financial reports and statistics.
+- Multi-currency selection.
 
 ## Tech Stack
 
 - Next.js
+- React
 - TypeScript
 - Tailwind CSS
 - Supabase
 - PostgreSQL
+
+## Project Status
+
+Currently under development.
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone http://localhost:3000
